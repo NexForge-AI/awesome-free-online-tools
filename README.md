@@ -29,6 +29,7 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 - [WebTools Engine – JSON Formatter, Regex Tester, Diff Checker](https://blazesolutions.info/developer-tools)
 - [JSONLint](https://jsonlint.com/)
 - [Caesar Cipher](https://blazesolutions.info/tools/caesar-cipher)
+- [Text Tool Shed Unicode Converter](https://texttoolshed.com/unicode-converter/) - Convert text to Unicode code points, HTML entities and escapes, and decode those formats back into text.
 
 ---
 **Contributing**: Found a great free tool? Open a PR!
