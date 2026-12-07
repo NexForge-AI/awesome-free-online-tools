@@ -29,6 +29,7 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 - [WebTools Engine – JSON Formatter, Regex Tester, Diff Checker](https://blazesolutions.info/developer-tools)
 - [JSONLint](https://jsonlint.com/)
 - [Caesar Cipher](https://blazesolutions.info/tools/caesar-cipher)
+- [Device Tool Shed Screen Resolution Checker](https://devicetoolshed.com/screen-resolution/) - Read screen and viewport dimensions and device pixel ratio before diagnosing a responsive layout issue.
 
 ---
 **Contributing**: Found a great free tool? Open a PR!
