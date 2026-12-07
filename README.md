@@ -11,6 +11,7 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 - [WebTools Engine – Image Compressor & Metadata Remover](https://blazesolutions.info/image-tools) — compress, resize, crop, strip EXIF data client-side
 - [TinyPNG](https://tinypng.com/)
 - [Squoosh](https://squoosh.app/)
+- [Photo Tool Shed HEIC to JPG](https://phototoolshed.com/heic-to-jpg/) — Convert batches of iPhone HEIC photos to JPG or PNG on-device and download the files together.
 
 ## SEO Tools
 - [WebTools Engine – SEO Toolkit](https://blazesolutions.info/seo-tools) — meta title/description checker, readability score, schema validator, website carbon calculator
