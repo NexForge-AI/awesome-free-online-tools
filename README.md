@@ -21,6 +21,7 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 ## Generators
 - [WebTools Engine – QR Code, Barcode & UTM Builder](https://blazesolutions.info/generators)
 - [QR Code Monkey](https://www.qrcode-monkey.com/)
+- [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) - Generate Code 128, UPC and EAN barcodes in the browser and export them as SVG or PNG.
 
 ## Calculators
 - [WebTools Engine – Loan, TDEE, Discount Calculators](https://blazesolutions.info/calculators)
