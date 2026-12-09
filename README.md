@@ -21,6 +21,7 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 ## Generators
 - [WebTools Engine – QR Code, Barcode & UTM Builder](https://blazesolutions.info/generators)
 - [QR Code Monkey](https://www.qrcode-monkey.com/)
+- [Doc Tool Shed](https://doctoolshed.com/) — Free document templates with live preview and Word or PDF downloads.
 
 ## Calculators
 - [WebTools Engine – Loan, TDEE, Discount Calculators](https://blazesolutions.info/calculators)
