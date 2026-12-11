@@ -24,6 +24,7 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 
 ## Calculators
 - [WebTools Engine – Loan, TDEE, Discount Calculators](https://blazesolutions.info/calculators)
+- [Gaming PC Hosting Electricity Calculator](https://vexioagency.github.io/pc-hosting-costs/) — Estimate extra power costs and break-even playtime from three measurements: the PC's normal state, waiting for a player, and active play.
 
 ## Developer Tools
 - [WebTools Engine – JSON Formatter, Regex Tester, Diff Checker](https://blazesolutions.info/developer-tools)
