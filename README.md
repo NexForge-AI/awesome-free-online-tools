@@ -11,6 +11,7 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 - [WebTools Engine – Image Compressor & Metadata Remover](https://blazesolutions.info/image-tools) — compress, resize, crop, strip EXIF data client-side
 - [TinyPNG](https://tinypng.com/)
 - [Squoosh](https://squoosh.app/)
+- [SnapShrink](https://snapshrink-tools.pages.dev) — 255+ free browser-only image tools: compress to a target KB, convert WebP/AVIF/JPEG/PNG, resize and crop (Shopify 2048×2048, Discord 256 KB, Etsy 2000×2000), strip EXIF/GPS — up to 60 files, no upload, no signup
 
 ## SEO Tools
 - [WebTools Engine – SEO Toolkit](https://blazesolutions.info/seo-tools) — meta title/description checker, readability score, schema validator, website carbon calculator
