@@ -24,6 +24,8 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 
 ## Calculators
 - [WebTools Engine – Loan, TDEE, Discount Calculators](https://blazesolutions.info/calculators)
+- [US Soccer Coaching License Pathway Guide](https://soccer-coaching-license-two.vercel.app/) – Free, no-sign-up license finder and cost guide for youth soccer coaches: next U.S. Soccer license in three taps, published host fees by level (D about $300–$550, C about $1,300–$1,950), and a Jan 1, 2027 pathway-change checker. Independent guide, not affiliated with U.S. Soccer.
+
 
 ## Developer Tools
 - [WebTools Engine – JSON Formatter, Regex Tester, Diff Checker](https://blazesolutions.info/developer-tools)
