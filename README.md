@@ -24,6 +24,7 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 
 ## Calculators
 - [WebTools Engine – Loan, TDEE, Discount Calculators](https://blazesolutions.info/calculators)
+- [Gravel Calculator](https://gravel-calculator-six.vercel.app/) — free gravel calculator for driveways, paths and patios: cubic yards, US tons and bags from area and depth, no sign-up
 
 ## Developer Tools
 - [WebTools Engine – JSON Formatter, Regex Tester, Diff Checker](https://blazesolutions.info/developer-tools)
