@@ -9,6 +9,7 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 
 ## Image Tools
 - [WebTools Engine – Image Compressor & Metadata Remover](https://blazesolutions.info/image-tools) — compress, resize, crop, strip EXIF data client-side
+- [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) — Convert an image into a Minecraft block blueprint with material counts and a PNG reference.
 - [TinyPNG](https://tinypng.com/)
 - [Squoosh](https://squoosh.app/)
 
