@@ -23,6 +23,7 @@ A curated list of genuinely useful, free, no-signup-required online tools — or
 - [QR Code Monkey](https://www.qrcode-monkey.com/)
 
 ## Calculators
+- [GradeCalculator.top](https://gradecalculator.top/)
 - [WebTools Engine – Loan, TDEE, Discount Calculators](https://blazesolutions.info/calculators)
 
 ## Developer Tools
